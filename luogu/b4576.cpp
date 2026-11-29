@@ -3,13 +3,15 @@
 using namespace std;
 
 int main(){
-	for(int i = 1;i <= 8;i++){
-		for(int i = 1;i <= 16;i++){
-			cout<<"*";
-		}
-		cout<<endl;
-	}
 	int a,b,c;
 	cin>>a>>b>>c;
-
+	for (int i = 1;i <= 128;i++) {
+		if(i == a || i == b || i == c)
+			cout<<char(i); 
+		else
+			cout << '*';
+		if(i % 16 == 0)
+			cout << endl;
+	}
+	return 0;
 }
